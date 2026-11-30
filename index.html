@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Cafe — freshly brewed coffee, our menu and coffee stories. Laboratory 8, variant 2."
+    />
+    <title>Cafe — Цаплюк О.Г. — ІП-41 — Лабораторна 8</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#home" aria-label="Cafe home"
+          ><img src="images/logo.png" alt="Cafe" width="123" height="30"
+        /></a>
+        <div class="header-right">
+          <div class="opening-hours">
+            <span>Mon–Fri: 8am to 2pm</span><span>Sat–Sun: 11am to 4pm</span
+            ><a href="tel:01269852367512">(012) 6985 236 7512</a>
+          </div>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-controls="navigation"
+            aria-expanded="false"
+            aria-label="Open navigation"
+          >
+            <span></span><span></span><span></span>
+          </button>
+          <nav id="navigation" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#coffee">Coffee</a>
+            <a href="#review">Review</a>
+            <a href="#blog">Blog</a>
+            <details class="pages">
+              <summary>Pages</summary>
+              <div>
+                <a href="#gallery">Gallery</a><a href="#coffee">Our menu</a>
+              </div>
+            </details>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-heading">
+        <div class="container hero-content">
+          <p class="eyebrow">Now you can feel the energy</p>
+          <h1 id="hero-heading">Start your day with<br />a black Coffee</h1>
+          <a class="buy-button" href="#coffee">Buy now</a>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-heading">
+        <div class="container about-grid">
+          <a
+            class="video-preview"
+            href="https://www.youtube.com/watch?v=ARA0AxrnHdM"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Watch the coffee making video on YouTube (opens a new tab)"
+          >
+            <img
+              class="video-poster"
+              src="images/video-bg.jpg"
+              alt="Barista preparing a cup of coffee"
+            />
+            <span class="video-shade"></span>
+            <img
+              class="play-icon"
+              src="images/play-icon.png"
+              alt=""
+              width="50"
+              height="50"
+            />
+          </a>
+          <div class="about-copy">
+            <p class="eyebrow">Live coffee making process.</p>
+            <h2 id="about-heading">We Telecast our<br />Coffee Making Live</h2>
+            <p class="about-intro">
+              We are here to listen from you deliver excellence
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim.
+            </p>
+            <img
+              class="signature"
+              src="images/signature.png"
+              alt="Our coffee master's signature"
+              width="150"
+              height="50"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="menu-section section-space"
+        id="coffee"
+        aria-labelledby="menu-heading"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="menu-heading">What kind of Coffee we serve for you</h2>
+            <p>Who are in extremely love with eco friendly system.</p>
+          </div>
+          <div class="menu-grid">
+            <article class="menu-card">
+              <div class="menu-card-heading">
+                <h3>Cappuccino</h3>
+                <span>$49</span>
+              </div>
+              <p>
+                Usage of the Internet is becoming more common due to rapid
+                advance.
+              </p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-card-heading">
+                <h3>Americano</h3>
+                <span>$49</span>
+              </div>
+              <p>
+                Usage of the Internet is becoming more common due to rapid
+                advance.
+              </p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-card-heading">
+                <h3>Espresso</h3>
+                <span>$49</span>
+              </div>
+              <p>
+                Usage of the Internet is becoming more common due to rapid
+                advance.
+              </p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-card-heading">
+                <h3>Macchiato</h3>
+                <span>$49</span>
+              </div>
+              <p>
+                Usage of the Internet is becoming more common due to rapid
+                advance.
+              </p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-card-heading">
+                <h3>Mocha</h3>
+                <span>$49</span>
+              </div>
+              <p>
+                Usage of the Internet is becoming more common due to rapid
+                advance.
+              </p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-card-heading">
+                <h3>Coffee Latte</h3>
+                <span>$49</span>
+              </div>
+              <p>
+                Usage of the Internet is becoming more common due to rapid
+                advance.
+              </p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-card-heading">
+                <h3>Piccolo Latte</h3>
+                <span>$49</span>
+              </div>
+              <p>
+                Usage of the Internet is becoming more common due to rapid
+                advance.
+              </p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-card-heading">
+                <h3>Ristretto</h3>
+                <span>$49</span>
+              </div>
+              <p>
+                Usage of the Internet is becoming more common due to rapid
+                advance.
+              </p>
+            </article>
+            <article class="menu-card">
+              <div class="menu-card-heading">
+                <h3>Affogato</h3>
+                <span>$49</span>
+              </div>
+              <p>
+                Usage of the Internet is becoming more common due to rapid
+                advance.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="gallery-section section-space"
+        id="gallery"
+        aria-labelledby="gallery-heading"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="gallery-heading">What kind of Coffee we serve for you</h2>
+            <p>Who are in extremely love with eco friendly system.</p>
+          </div>
+          <div class="gallery-grid">
+            <button
+              class="gallery-item gallery-1"
+              type="button"
+              data-photo="images/g1.jpg"
+              aria-label="View photo: Coffee poured into glass cups"
+            >
+              <img
+                src="images/g1.jpg"
+                alt="Coffee poured into glass cups"
+                loading="lazy"
+              />
+            </button>
+            <button
+              class="gallery-item gallery-2"
+              type="button"
+              data-photo="images/g2.jpg"
+              aria-label="View photo: A cup of coffee and roasted beans"
+            >
+              <img
+                src="images/g2.jpg"
+                alt="A cup of coffee and roasted beans"
+                loading="lazy"
+              />
+            </button>
+            <button
+              class="gallery-item gallery-3"
+              type="button"
+              data-photo="images/g3.jpg"
+              aria-label="View photo: Friends enjoying coffee together"
+            >
+              <img
+                src="images/g3.jpg"
+                alt="Friends enjoying coffee together"
+                loading="lazy"
+              />
+            </button>
+            <button
+              class="gallery-item gallery-4"
+              type="button"
+              data-photo="images/g4.jpg"
+              aria-label="View photo: Freshly ground coffee in a portafilter"
+            >
+              <img
+                src="images/g4.jpg"
+                alt="Freshly ground coffee in a portafilter"
+                loading="lazy"
+              />
+            </button>
+            <button
+              class="gallery-item gallery-5"
+              type="button"
+              data-photo="images/g5.jpg"
+              aria-label="View photo: Espresso being prepared"
+            >
+              <img
+                src="images/g5.jpg"
+                alt="Espresso being prepared"
+                loading="lazy"
+              />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="reviews-section section-space"
+        id="review"
+        aria-labelledby="review-heading"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="review-heading">What kind of Coffee we serve for you</h2>
+            <p>Who are in extremely love with eco friendly system.</p>
+          </div>
+          <div class="reviews-grid">
+            <article class="review">
+              <img
+                src="images/r1.png"
+                alt="Premium coffee partner"
+                width="63"
+                height="40"
+              />
+              <div class="review-title">
+                <h3>lorem ipsum</h3>
+                <span class="stars" aria-label="3 out of 5 stars"
+                  >★★★<span>★★</span></span
+                >
+              </div>
+              <p>
+                Accessories Here you can find the best computer accessory for
+                your laptop, monitor, printer, scanner, speaker. Here you can
+                find the best computer accessory for your laptop, monitor,
+                printer, scanner, speaker.
+              </p>
+            </article>
+            <article class="review">
+              <img
+                src="images/r2.png"
+                alt="Creative coffee partner"
+                width="69"
+                height="40"
+              />
+              <div class="review-title">
+                <h3>lorem ipsum</h3>
+                <span class="stars" aria-label="3 out of 5 stars"
+                  >★★★<span>★★</span></span
+                >
+              </div>
+              <p>
+                Accessories Here you can find the best computer accessory for
+                your laptop, monitor, printer, scanner, speaker. Here you can
+                find the best computer accessory for your laptop, monitor,
+                printer, scanner, speaker.
+              </p>
+            </article>
+          </div>
+          <dl class="stats">
+            <div>
+              <dt>Happy Client</dt>
+              <dd>2536</dd>
+            </div>
+            <div>
+              <dt>Total Projects</dt>
+              <dd>7562</dd>
+            </div>
+            <div>
+              <dt>Cups Coffee</dt>
+              <dd>2013</dd>
+            </div>
+            <div>
+              <dt>Total Submitted</dt>
+              <dd>10536</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section
+        class="blog-section section-space"
+        id="blog"
+        aria-labelledby="blog-heading"
+      >
+        <div class="container">
+          <div class="section-heading">
+            <h2 id="blog-heading">What kind of Coffee we serve for you</h2>
+            <p>Who are in extremely love with eco friendly system.</p>
+          </div>
+          <div class="blog-grid">
+            <article class="blog-card">
+              <img
+                src="images/b1.jpg"
+                alt="Latte art poured into a white cup"
+                loading="lazy"
+              />
+              <div class="tags"><span>Travel</span><span>Life Style</span></div>
+              <h3>Portable latest Fashion for young women</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore.
+              </p>
+              <time datetime="2018-01-31">31st January, 2018</time>
+            </article>
+            <article class="blog-card">
+              <img
+                src="images/b2.jpg"
+                alt="A woman holding a Choose Happy coffee cup"
+                loading="lazy"
+              />
+              <div class="tags"><span>Travel</span><span>Life Style</span></div>
+              <h3>Portable latest Fashion for young women</h3>
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore.
+              </p>
+              <time datetime="2018-01-31">31st January, 2018</time>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="photo-dialog" aria-label="Gallery photo">
+      <button class="close-dialog" type="button" aria-label="Close photo">
+        ×
+      </button>
+      <img src="images/g1.jpg" alt="" />
+    </dialog>
+  </body>
+</html>
